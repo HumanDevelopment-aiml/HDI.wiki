@@ -13,7 +13,7 @@
     1. Implement
     2. Unit test
 5. Testing
-6. Repeat 2-4 as necessary
+6. Repeat 2-5 as necessary
 7. Conclusion
     1. Results
     2. What we achieved
