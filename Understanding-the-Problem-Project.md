@@ -1,1 +1,0 @@
-What is this project trying to solve?
