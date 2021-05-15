@@ -6,3 +6,5 @@ Education Dataset
 http://dataexplorer.wittgensteincentre.org/wcde-v2/
 
 Gapminder Dataset https://www.gapminder.org/data/
+
+Sustainable development goals https://sdgs.un.org/goals
