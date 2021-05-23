@@ -1,13 +1,3 @@
-**GIT STAGES:**
-
-1. Step 1: Install git and create a GitHub account.
-2. Step 2: Create a local git repository. 
-3. Step 3: Add a new file to the repo. 
-4. Step 4: Add a file to the staging environment. 
-5. Step 5: Create a commit. 
-6. Step 6: Create a new branch. 
-7. Step 7: Create a new repository on GitHub. 
-8. Step 8: Push a branch to GitHub.
 
 **GIT BRANCHES:**
 
