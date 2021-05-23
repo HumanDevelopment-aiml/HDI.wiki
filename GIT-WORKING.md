@@ -1,4 +1,4 @@
-** GIT STAGES:**
+**GIT STAGES:**
 
 1. Step 1: Install git and create a GitHub account.
 2. Step 2: Create a local git repository. 
@@ -20,28 +20,28 @@
 **GIT COMMANDS:**
 
 * git config --global user.name "Your name" 
-*  git config --global user.email "Your email" //These commands will set up your identity - Name and Email address. And this information will be used 
-*  with every commit.
+*  git config --global user.email "Your email"  -- These commands will set up your identity - Name and Email address. And this information will be used
+with every commit.
 
-*  git version //It is to check which version of Git you are using.
+*  git version  -- It is to check which version of Git you are using.
 
-*  git init  //This command will create a blank new repository, and then you can store your source code inside this repository. 
+*  git init  -- This command will create a blank new repository, and then you can store your source code inside this repository. 
 
-*  git clone <your project URL>  //You will use the Git clone when you need to make a copy on an existing repository. The git clone command internally uses the git init command first and then checks out all its contents.
+*  git clone <your project URL>  -- You will use the Git clone when you need to make a copy on an existing repository. The git clone command internally uses the git init command first and then checks out all its contents.
 
-*  git add your_file_name //The Git add command will add all the new code files or modified files into your repository. 
+*  git add your_file_name   -- The Git add command will add all the new code files or modified files into your repository. 
 
-*  git branch -b krishna/readme //This Creates a new branch called ＜Krishna＞. This does not check out the new branch.
+*  git branch -b krishna/readme --  This Creates a new branch called ＜Krishna＞. This does not check out the new branch.
 
-*  git checkout -b krishna/readme //This Git command is used to switch between branches.
+*  git checkout -b krishna/readme  --  This Git command is used to switch between branches.
 
-*  git commit -m "add data sources" README.md //The Git commit will add your changes to your local repository.
+*  git commit -m "add data sources" README.md   --  The Git commit will add your changes to your local repository.
 
-*  git status //The git status command displays the state of the working directory and the staging area. It lets you see which changes have been staged.
+*  git status  -- The git status command displays the state of the working directory and the staging area. It lets you see which changes have been staged.
 
-*  git push //The git push command is used to upload local repository content to a remote repository. 
+*  git push  --  The git push command is used to upload local repository content to a remote repository. 
 
-*  git stash //The git stash command can help you to (temporarily but safely) store your uncommitted local changes - and leave you with a clean working copy. 
+*  git stash  --  The git stash command can help you to (temporarily but safely) store your uncommitted local changes - and leave you with a clean working copy. 
 
 *  git fetch //This command will download all information for commits, refs, etc., so you can review it before applying those changes in your local repository.
 
