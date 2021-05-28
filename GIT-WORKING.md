@@ -21,7 +21,7 @@ with every commit.
 
 *  git add your_file_name   // The Git add command will add all the new code files or modified files into your repository. 
 
-*  git branch -b krishna/readme  //  This Creates a new branch called ＜Krishna＞. This does not check out the new branch.
+*  git branch -b krishna/readme  //  This Creates a new branch called ＜krishna/readme＞. This does not check out the new branch.
 
 *  git checkout -b krishna/readme  //  This Git command is used to switch between branches.
 
@@ -37,13 +37,13 @@ with every commit.
 
 *  git rebase origin/main  //  It integrates two branches into a single branch with one exception. You should use the Git rebase command when you have multiple private branches to consolidate into a single branch.
 
-* git merge <branch_name>  //  Git merge helps you to integrate changes from two branches into a single branch. 
+* git merge <branch_name>  //  Git merge helps you to integrate changes from two branches into a single branch. Dont use this. use fetch and then rebase 
 
 *  git stash pop  //  the git stash pop applies your changes to your current working directory but it also deletes the stash from the stash stack.
 
-*  git push -f  //  The git push command is used to upload local repository content to a remote repository. 
+*  git push -f  //  The git push command is used to FORCE upload local repository content to a remote repository. Use with caution
 
-*  git checkout README.md  //  This will open the readme file you have created.
+*  git checkout README.md  //  This will reset the changes to README.md file, all changes to file are lost. Use with caution
 
 *  git diff  //  This is used to compare two git files or branches before you commit or push.
 
